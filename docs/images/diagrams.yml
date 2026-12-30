@@ -1,0 +1,23 @@
+# The content of each image. The style and the icons live in SVN11X/standards. Never edit an SVG by hand.
+# From a clone of standards: python scripts/diagrams.py build --folder ../rutina_libre/docs/images
+
+diagrams:
+  capture-home:
+    format: capture
+    file: home
+    date: 2026-12-30
+    title: {es: "¿Qué ves al entrar?", en: "What do you see when you open it?"}
+    alt:
+      es: "La página de Rutina Libre con botones para crear una rutina o identificar un ejercicio."
+      en: "The Rutina Libre page with buttons to create a routine or identify an exercise."
+
+  how-it-works:
+    format: steps
+    title: {es: "¿Cómo se arma una rutina?", en: "How is a routine built?"}
+    alt:
+      es: "Buscas un ejercicio, lo sumas a tu rutina y la descargas en un PDF."
+      en: "You search for an exercise, add it to your routine and download it as a PDF."
+    cards:
+      - {role: person, icon: search, es: ["Busca", "nombre o dibujo"], en: ["Search", "name or drawing"]}
+      - {role: work, icon: calendar, es: ["Tu rutina", "por días"], en: ["Your routine", "by days"]}
+      - {role: ok, icon: download, es: ["PDF", "para llevar"], en: ["PDF", "to take along"]}
